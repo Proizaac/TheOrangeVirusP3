@@ -103,6 +103,7 @@ GameObject:
   - component: {fileID: 4644860851065327723}
   - component: {fileID: 7415734402566158793}
   - component: {fileID: 8313813528807965204}
+  - component: {fileID: -3384199737961251780}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -180,3 +181,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyMovement
   _speed: 1
   _rotationSpeed: 100
+--- !u!114 &-3384199737961251780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1608780465930532141}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2eed809a2c449f340b7f96e91bfc58e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  _damageAmount: 0

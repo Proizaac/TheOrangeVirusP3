@@ -1,6 +1,7 @@
 using System.Collections;   
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Shooting : MonoBehaviour
 {
@@ -42,4 +43,5 @@ public class Shooting : MonoBehaviour
             Instantiate(bulletPrefab, bulletTransform.position, Quaternion.identity);
         }
     }
+    
 }
